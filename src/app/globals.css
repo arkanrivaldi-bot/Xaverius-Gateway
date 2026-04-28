@@ -1,0 +1,78 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 322 20% 98%;
+    --foreground: 322 50% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 322 50% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 322 50% 10%;
+    --primary: 322 72% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 322 20% 92%;
+    --secondary-foreground: 322 72% 50%;
+    --muted: 322 20% 90%;
+    --muted-foreground: 322 20% 45%;
+    --accent: 322 81% 60%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 322 20% 85%;
+    --input: 322 20% 85%;
+    --ring: 322 72% 50%;
+    --radius: 1rem;
+  }
+  .dark {
+    --background: 322 50% 5%;
+    --foreground: 322 20% 94%;
+    --card: 322 50% 8%;
+    --card-foreground: 322 20% 94%;
+    --popover: 322 50% 8%;
+    --popover-foreground: 322 20% 94%;
+    --primary: 322 81% 60%;
+    --primary-foreground: 322 50% 5%;
+    --secondary: 322 50% 15%;
+    --secondary-foreground: 322 81% 60%;
+    --muted: 322 30% 15%;
+    --muted-foreground: 322 20% 65%;
+    --accent: 322 81% 60%;
+    --accent-foreground: 322 50% 5%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 322 30% 15%;
+    --input: 322 30% 15%;
+    --ring: 322 81% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline font-bold;
+  }
+}
+
+.animate-fade-in {
+  opacity: 0;
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

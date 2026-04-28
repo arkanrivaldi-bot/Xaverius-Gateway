@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-school",
+      "description": "SMA Xaverius 1 Palembang main building",
+      "imageUrl": "https://picsum.photos/seed/xaverius1/1200/600",
+      "imageHint": "school building architecture"
+    },
+    {
+      "id": "students-learning",
+      "description": "Students collaborating in a modern classroom",
+      "imageUrl": "https://picsum.photos/seed/students/800/600",
+      "imageHint": "students learning"
+    },
+    {
+      "id": "extracurricular-sports",
+      "description": "Basketball game at school court",
+      "imageUrl": "https://picsum.photos/seed/sports/800/600",
+      "imageHint": "basketball game"
+    },
+    {
+      "id": "lab-facility",
+      "description": "Modern science laboratory",
+      "imageUrl": "https://picsum.photos/seed/lab/800/600",
+      "imageHint": "science laboratory"
+    },
+    {
+      "id": "faculty-meeting",
+      "description": "Dedicated faculty members in a meeting",
+      "imageUrl": "https://picsum.photos/seed/faculty/800/600",
+      "imageHint": "teachers working"
+    },
+    {
+      "id": "graduation",
+      "description": "Successful students at graduation ceremony",
+      "imageUrl": "https://picsum.photos/seed/grad/800/600",
+      "imageHint": "graduation ceremony"
+    },
+    {
+      "id": "library",
+      "description": "Quiet and resourceful school library",
+      "imageUrl": "https://picsum.photos/seed/library/800/600",
+      "imageHint": "school library"
+    },
+    {
+      "id": "art-class",
+      "description": "Students practicing art in class",
+      "imageUrl": "https://picsum.photos/seed/art/800/600",
+      "imageHint": "art students"
+    }
+  ]
+}
